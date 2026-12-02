@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# LoCoMo 数据集不上传（体积与许可），按 README 说明自行下载
+data/locomo10.json
